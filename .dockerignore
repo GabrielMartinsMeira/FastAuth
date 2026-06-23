@@ -1,0 +1,30 @@
+# Ambiente virtual Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Banco de dados local
+*.db
+*.sqlite3
+
+# Variáveis de ambiente locais
+.env
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Documentação e artefatos
+*.md
+LICENSE
+
+# OS
+Thumbs.db
+.DS_Store
